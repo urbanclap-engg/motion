@@ -23,7 +23,7 @@ You can check current version of motion library [here](https://www.npmjs.com/pac
 
 React Native, offers the finest mental paradigm for creating products. However, when it comes to developing a multi-platform solution at scale, Platform.OS is everywhere. This is what we call an anti-pattern.
 
-If you find yourself writing Platform.OS === 'web' when building UI inside of your app, something is wrong.Third-party libraries with a centralised API should handle platform discrepancies. That's what makes (the mental model behind) React Native so appealing: `write once, run anywhere`.
+If you find yourself writing Platform.OS === 'web' when building UI inside of your app, something is wrong. Third-party libraries with a centralised API should handle platform discrepancies. That's what makes (the mental model behind) React Native so appealing: `write once, run anywhere`.
 
 We decided to create our own in-house animation library after months of experimenting with various animation solutions on the web and in native apps. Everything started to make sense with the help of Reanimated v2. What we wanted was a fast animation library that allowed us to specify different animation states using component props. Hooks aren't required. Styles should transition automatically in the same way as CSS transitions do.
 

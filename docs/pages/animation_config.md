@@ -52,7 +52,7 @@ const animationConfig: BaseMotionProps = {
 ```
 
 ## Scale Animations
-If you want your button to scale in both direction giving a circle expansion effect, you can create config somewhat like below mentioned and pass it to the Motion.View rest all will be handled internally.
+If you want your button to scale in both directions giving a circle expansion effect, you can create config somewhat like below mentioned and pass it to the Motion.View rest all will be handled internally.
 
 ```
 const scaleAnimationConfig: [
@@ -100,7 +100,7 @@ const slideAnimationConfig: PositionBasedAnimationProps = [{
 	
 const animationConfig: BaseMotionProps = {
   opacityProps: opacityConfig,
-  slideAnimationProps: scaleAnimationConfig,
+  slideAnimationProps: slideAnimationConfig,
   animationStrategy: AnimationStrategy.REGULAR,
   delay: 0,
 };

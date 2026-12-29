@@ -38,7 +38,7 @@ module.exports = {
         "react/jsx-filename-extension": ["warn", { "extensions": [".tsx",] }],
 		'@typescript-eslint/ban-ts-comment': 'off',
 		'react/jsx-no-useless-fragment': 'off',
-		// Below Rules will sonn be moved to error severity
+		// Below Rules will soon be moved to error severity
 		'@typescript-eslint/ban-types': 'warn',
 		'react/no-unused-class-component-methods': 'warn',
 		'eqeqeq': 'warn',

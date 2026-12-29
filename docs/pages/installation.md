@@ -22,7 +22,7 @@ npm install @uc-engg/motion
 
 ## Create your first animation
 ```
-import Motion from '@design-components/motion';
+import Motion from '@uc-engg/motion';
 
 <Motion.View {...motionConfig}>
     {children}
