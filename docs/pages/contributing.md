@@ -22,13 +22,13 @@ This will let us talk through your proposal API and/or implementation before you
 
 ## Documentation
 
-Attach the documentation related to the change in respective .md file in the [docs folder](https://github.com/urbanclap-engg/motion/tree/main/documentation/docs).
+Attach the documentation related to the change in respective .md file in the [docs folder](https://github.com/urbanclap-engg/motion/tree/main/docs).
 
 ## Development
-The process of proposing a change to React Native can be summarized as follows:
+The process of proposing a change to Motion can be summarized as follows:
 
 1. Fork the [Motion repository](https://github.com/urbanclap-engg/motion) and create your branch from main.
-2. Make the desired changes to React Native sources.
+2. Make the desired changes to Motion sources.
 3. If you've added code that should be tested, add tests.
 4. If you've changed APIs, update the documentation, which lives in [docs folder](https://github.com/urbanclap-engg/motion/tree/main/docs).
 5. Ensure the test suite passes, either locally or on CI once you opened a pull request.
